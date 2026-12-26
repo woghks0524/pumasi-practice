@@ -1,0 +1,17 @@
+{
+  "disableClaudeAiConnectors": true,
+  "permissions": {
+    "deny": [
+      "mcp__*",
+      "WebFetch",
+      "WebSearch",
+      "Bash(curl *)",
+      "Bash(wget *)",
+      "Edit(/.claude/**)",
+      "Edit(/.github/**)",
+      "Edit(/common/**)",
+      "Edit(/pieces/**)",
+      "Edit(/CLAUDE.md)"
+    ]
+  }
+}
